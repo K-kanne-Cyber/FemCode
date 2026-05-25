@@ -4,7 +4,7 @@ A community resource for women in tech.
 
 ## About
 
-FemCode is a plaform for connecting, learning, and growing together in the tech industry.
+FemCode is a platform for connecting, learning, and growing together in the tech industry.
 
 ## Getting Started
 
@@ -14,4 +14,4 @@ FemCode is a plaform for connecting, learning, and growing together in the tech 
 
 ## Contributing
 
-We welcom contributions from everyone. Please read our contributing guidelines before submiting a pull request.
+We welcome contributions from everyone. Please read our contributing guidelines before submitting a pull request.
